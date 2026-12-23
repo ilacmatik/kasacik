@@ -848,6 +848,18 @@ for i, x in enumerate(Q):
         x["y"] = 1327
         x["t"] = "İlk Akçe"
 
+
+# ======== Paket 2 (Aralık 2026) ========
+from quiz_paket2 import P2  # noqa: E402
+
+for row in P2:
+    q(*row)
+assert len(Q) % 5 == 0, "soru sayısı 5'in katı olmalı"
+assert len({x["q"] for x in Q}) == len(Q), "tekrarlanan soru var"
+for i, x in enumerate(Q):
+    x.setdefault("id", f"q{i + 1:03d}")
+    assert 0 <= x["a"] < 4 and len(x["o"]) == 4 and len(set(x["o"])) == 4, x["q"]
+
 # ======== Tanışma turu (yarışmayı ilk açan herkese bir kez, "vay be!" soruları) ========
 # dup: aynı bilgi günlük havuzda da varsa; turu oynayan kişiye o soru yerine "spares" listesinden biri gelir.
 INTRO = []
@@ -907,7 +919,7 @@ for k, x in enumerate(SPARES):
     x["id"] = f"s{k + 1}"
 
 out = {
-    "version": "2026-11-04",
+    "version": "2026-12-23",
     "start": "2026-11-03",
     "perDay": 5,
     "questions": Q,

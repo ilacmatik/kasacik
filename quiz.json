@@ -1,5 +1,5 @@
 {
- "version": "2026-11-04",
+ "version": "2026-12-23",
  "start": "2026-11-03",
  "perDay": 5,
  "questions": [
@@ -4144,6 +4144,2131 @@
    "h": "İlk günün son sorusunu hatırla.",
    "k": "Kese ile Akçe, tarihten gelen bir aşk hikâyesi 💛",
    "id": "q240"
+  },
+  {
+   "c": "kelime",
+   "d": 1,
+   "q": "\"Alışveriş\" kelimesi hangi iki fiilden oluşur?",
+   "o": [
+    "Almak ve vermek",
+    "Aramak ve varmak",
+    "Almak ve varmak",
+    "Aşmak ve vermek"
+   ],
+   "a": 0,
+   "x": "Alış + veriş: birinden alır, karşılığını verirsin. Türkçenin en dürüst kelimelerinden biri!",
+   "s": "TDK Güncel Türkçe Sözlük",
+   "h": "Kelimeyi ortadan ikiye böl.",
+   "k": "Kesecik hep \"alış\" kısmında takılıyor 😄",
+   "id": "q241"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "1.000 ₺'lik ürüne önce %50 zam, sonra %50 indirim yapıldı. Son fiyat ne olur?",
+   "o": [
+    "1.000 ₺",
+    "900 ₺",
+    "750 ₺",
+    "500 ₺"
+   ],
+   "a": 2,
+   "x": "Zamla 1.500 ₺ olur; indirim 1.500'ün yarısını düşürür: 750 ₺. Yüzdeler hep o anki fiyattan hesaplanır, birbirini götürmez.",
+   "s": "Basit hesap",
+   "h": "İndirim, zamlı fiyattan hesaplanıyor.",
+   "k": "Ben de 1.000 dedim, kimseye söylemeyin 🙈",
+   "id": "q242"
+  },
+  {
+   "c": "dunya",
+   "d": 3,
+   "q": "Dünyada barkodu okutularak satılan ilk ürün neydi?",
+   "o": [
+    "Bir şişe süt",
+    "Bir paket sakız",
+    "Bir gazete",
+    "Bir kutu çorba"
+   ],
+   "a": 1,
+   "x": "26 Haziran 1974'te ABD'nin Ohio eyaletinde bir markette bir paket sakız kasadan \"bip\" diye geçti. O günden beri kasalar ötüyor!",
+   "s": "GS1 / Smithsonian",
+   "h": "Küçük, çiğnenir ama yutulmaz.",
+   "k": "Tarihe geçen sakız! Benimki hep saça yapışır 😅",
+   "id": "q243"
+  },
+  {
+   "c": "tarih",
+   "d": 4,
+   "q": "Madeni paraların kenarındaki tırtıkların ilk amacı neydi?",
+   "o": [
+    "Süs",
+    "Kenarından maden kazınmasını önlemek",
+    "Elden kaymasını önlemek",
+    "Saymayı kolaylaştırmak"
+   ],
+   "a": 1,
+   "x": "Eskiden altın ve gümüş paraların kenarı kırpılıp biriktirilirdi. Tırtıklı kenar, kırpılan parayı hemen ele verdi.",
+   "s": "Britannica",
+   "h": "Açıkgözlere karşı bir önlem.",
+   "k": "Kenardan kırpan olmasın diye… çok zekice! ✂️",
+   "id": "q244"
+  },
+  {
+   "c": "altin",
+   "d": 5,
+   "q": "Olimpiyatlardaki \"altın\" madalya en çok hangi metalden yapılır?",
+   "o": [
+    "Altın",
+    "Bakır",
+    "Gümüş",
+    "Çelik"
+   ],
+   "a": 2,
+   "x": "Birincilik madalyasının en az %92,5'i gümüştür; üstünde yaklaşık 6 gram altın kaplama bulunur. Tamamı altın olan son madalya 1912'de verildi.",
+   "s": "Uluslararası Olimpiyat Komitesi",
+   "h": "İkinciye verilen madalyanın metali.",
+   "k": "Demek ikincilik o kadar da uzak değilmiş 🥈",
+   "id": "q245"
+  },
+  {
+   "c": "butce",
+   "d": 1,
+   "q": "Her gün 20 ₺ biriktirirsen bir yılda ne kadar olur?",
+   "o": [
+    "2.400 ₺",
+    "4.800 ₺",
+    "7.300 ₺",
+    "12.000 ₺"
+   ],
+   "a": 2,
+   "x": "20 × 365 = 7.300 ₺. Küçük tutarlar günde değil, yılda kendini gösterir.",
+   "s": "Basit hesap",
+   "h": "Bir yılda 365 gün var.",
+   "k": "Kumbaram şimdiden heyecanlandı 🐷",
+   "id": "q246"
+  },
+  {
+   "c": "kelime",
+   "d": 2,
+   "q": "\"Ekonomi\" kelimesi Yunancada aslında ne demekti?",
+   "o": [
+    "Altın sayma",
+    "Ev yönetimi",
+    "Büyük pazar",
+    "Devlet kasası"
+   ],
+   "a": 1,
+   "x": "Oikos (ev) + nomos (düzen, yönetim). İlk ekonomi evin bütçesiydi, yani şu an yaptığın şey!",
+   "s": "Nişanyan Sözlük",
+   "h": "Şu an nerede oturuyorsun?",
+   "k": "Yani evde bütçe yapan herkes ekonomist! 🏠",
+   "id": "q247"
+  },
+  {
+   "c": "dunya",
+   "d": 3,
+   "q": "The Economist dergisi 1986'dan beri ülkelerin para değerini hangi yiyecekle karşılaştırır?",
+   "o": [
+    "Pizza",
+    "Hamburger",
+    "Çikolata",
+    "Ekmek"
+   ],
+   "a": 1,
+   "x": "\"Big Mac endeksi\": aynı hamburgerin farklı ülkelerdeki fiyatına bakarak paraların alım gücünü eğlenceli biçimde kıyaslar.",
+   "s": "The Economist",
+   "h": "Ekmek arası, köfteli.",
+   "k": "Ekonomi dersi böyle anlatılsaydı hiç kaçırmazdım 🍔",
+   "id": "q248"
+  },
+  {
+   "c": "altin",
+   "d": 4,
+   "q": "Astronotların kask vizöründe neden ince bir altın tabaka bulunur?",
+   "o": [
+    "Güzel görünsün diye",
+    "Güneşin yakıcı ışınlarını yansıtsın diye",
+    "Telsiz çeksin diye",
+    "Kask ağır olsun diye"
+   ],
+   "a": 1,
+   "x": "Altın, kızılötesi ışınları çok iyi yansıtır. Saydam kalacak kadar ince bir tabaka astronotun gözünü ve yüzünü korur.",
+   "s": "NASA",
+   "h": "Uzayda güneş kremi yok!",
+   "k": "Güneş gözlüğünün en havalısı 😎",
+   "id": "q249"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "Avrupa'da ilk banknotları 1661'de hangi ülke çıkardı?",
+   "o": [
+    "İngiltere",
+    "Fransa",
+    "İsveç",
+    "İtalya"
+   ],
+   "a": 2,
+   "x": "İsveç'in bakır paraları o kadar ağırdı ki Stockholms Banco 1661'de kâğıt para çıkardı. Bakır levha para taşımaktansa kâğıt çok daha kolaydı!",
+   "s": "Britannica",
+   "h": "Kuzeyde, soğuk bir ülke.",
+   "k": "Ağır para taşıyınca insan icat çıkarıyor 😅",
+   "id": "q250"
+  },
+  {
+   "c": "deyim",
+   "d": 1,
+   "q": "\"Altın yumurtlayan tavuk\" sözü ne için kullanılır?",
+   "o": [
+    "Çok pahalı hayvan",
+    "Sürekli kazanç getiren şey ya da iş",
+    "Yalan haber",
+    "Şanssız kişi"
+   ],
+   "a": 1,
+   "x": "Düzenli gelir getiren iş ya da kişi için söylenir. Masaldaki gibi: acele edip tavuğu kesersen yumurtadan da olursun.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Masaldaki tavuk her gün ne yapıyordu?",
+   "k": "Bizim kümeste neden hiç yok ki 🐔",
+   "id": "q251"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "800 ₺'lik ayakkabıda %20 indirim var. Kasada ne ödersin?",
+   "o": [
+    "780 ₺",
+    "640 ₺",
+    "600 ₺",
+    "720 ₺"
+   ],
+   "a": 1,
+   "x": "800'ün %20'si 160 ₺ eder; 800 − 160 = 640 ₺. Pratik yol: 800'ü 0,8 ile çarp.",
+   "s": "Basit hesap",
+   "h": "Önce %10'unu bul, sonra ikiye katla.",
+   "k": "Kasada kafadan hesaplayınca çok havalı oluyor 😌",
+   "id": "q252"
+  },
+  {
+   "c": "kelime",
+   "d": 3,
+   "q": "\"Bonkör\" kelimesi Fransızcada ne demektir?",
+   "o": [
+    "İyi kalp",
+    "Boş cep",
+    "Güzel gün",
+    "Kolay para"
+   ],
+   "a": 0,
+   "x": "Bon cœur \"iyi kalp\" demektir. Türkçede eli açık, cömert kişi için kullanırız.",
+   "s": "Nişanyan Sözlük",
+   "h": "\"Bon\" iyi demek. Peki \"cœur\"?",
+   "k": "Cömertliğin kalpten geldiği belli 💛",
+   "id": "q253"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "Guatemala'nın para birimi \"quetzal\" adını nereden alır?",
+   "o": [
+    "Bir kuştan",
+    "Bir yanardağdan",
+    "Bir şehirden",
+    "Bir çiçekten"
+   ],
+   "a": 0,
+   "x": "Quetzal, uzun yeşil kuyruklu bir kuştur. Eski Mayalarda bu kuşun tüyleri çok değerliydi; para da adını ondan aldı.",
+   "s": "Britannica",
+   "h": "Uçuyor ve uzun kuyruklu.",
+   "k": "Cüzdandan uçup giden para bu olsa gerek 🦜",
+   "id": "q254"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "Dünyanın ilk vadeli işlem borsası sayılan Osaka'daki Dojima borsasında ne alınıp satılırdı?",
+   "o": [
+    "Altın",
+    "İpek",
+    "Pirinç",
+    "Çay"
+   ],
+   "a": 2,
+   "x": "Japonya'da vergiler ve maaşlar pirinçle ödenirdi. 1730'da resmen tanınan Dojima borsasında ileri tarihli pirinç alım satımı yapılıyordu.",
+   "s": "Britannica",
+   "h": "Suşinin ana malzemesi.",
+   "k": "Maaşı pirinçle almak… pilav günü her gün 🍚",
+   "id": "q255"
+  },
+  {
+   "c": "kelime",
+   "d": 1,
+   "q": "\"Müşteri\" kelimesinin kökü ne anlatır?",
+   "o": [
+    "Satın alan",
+    "Kapıyı çalan",
+    "Pazarlık eden",
+    "Gezen"
+   ],
+   "a": 0,
+   "x": "Arapça \"satın alma\" kökünden gelir: müşteri, satın alan kişidir.",
+   "s": "Nişanyan Sözlük",
+   "h": "Dükkâna girince ne yaparsın?",
+   "k": "Ben daha çok \"sadece bakıyorum\" diyenlerdenim 👀",
+   "id": "q256"
+  },
+  {
+   "c": "dunya",
+   "d": 2,
+   "q": "Japonya'da hangi madeni paraların ortası deliktir?",
+   "o": [
+    "1 ve 10 yen",
+    "5 ve 50 yen",
+    "100 ve 500 yen",
+    "Hepsinin"
+   ],
+   "a": 1,
+   "x": "5 ve 50 yenlerin ortası deliktir. Delik hem malzemeden kazandırır hem de parayı dokunarak ayırt etmeyi kolaylaştırır.",
+   "s": "Japonya Darphanesi",
+   "h": "İkisinde de aynı rakam var.",
+   "k": "İpe dizip kolye yapmak serbest mi? 📿",
+   "id": "q257"
+  },
+  {
+   "c": "butce",
+   "d": 3,
+   "q": "750 gramı 90 ₺ olan peynir mi, 1 kilosu 110 ₺ olan mı daha hesaplı?",
+   "o": [
+    "750 gramlık",
+    "1 kiloluk",
+    "İkisi aynı",
+    "Hesaplanamaz"
+   ],
+   "a": 1,
+   "x": "750 gramı 90 ₺ ise kilosu 120 ₺ eder; 110 ₺'lik olan daha ucuz. Raf etiketindeki \"birim fiyat\" bu hesabı senin yerine yapar.",
+   "s": "Basit hesap",
+   "h": "İkisini de kilo fiyatına çevir.",
+   "k": "Birim fiyat, etiketin en küçük ama en akıllı yazısı 🧀",
+   "id": "q258"
+  },
+  {
+   "c": "altin",
+   "d": 4,
+   "q": "Altını eritebilen ünlü asit karışımının adı nedir?",
+   "o": [
+    "Kral suyu",
+    "Altın suyu",
+    "Gül suyu",
+    "Ateş suyu"
+   ],
+   "a": 0,
+   "x": "Nitrik asit ve hidroklorik asit karışımına \"kral suyu\" (aqua regia) denir. Metallerin kralını çözebildiği için bu adı almıştır.",
+   "s": "Britannica",
+   "h": "Taçlı birinin adını taşıyor.",
+   "k": "Suyu bile kraliyet ailesinden 👑",
+   "id": "q259"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "Roma imparatoru Diocletianus 301 yılında fiyatlar artınca ne yaptı?",
+   "o": [
+    "Parayı yasakladı",
+    "Binden fazla ürüne tavan fiyat koydu",
+    "Pazarları kapattı",
+    "Vergileri kaldırdı"
+   ],
+   "a": 1,
+   "x": "Tavan Fiyatlar Fermanı ile buğdaydan ayakkabıya pek çok ürünün en yüksek fiyatı taşlara kazındı. Fermanın parçaları Anadolu'da da bulundu.",
+   "s": "Britannica",
+   "h": "Bir üst sınır koydu.",
+   "k": "Taşa kazınan etiket, değiştirmesi zor olur 🪨",
+   "id": "q260"
+  },
+  {
+   "c": "deyim",
+   "d": 1,
+   "q": "\"Sudan ucuz\" ne demektir?",
+   "o": [
+    "Islanmış mal",
+    "Çok ucuz",
+    "Bozuk ürün",
+    "Bedava su"
+   ],
+   "a": 1,
+   "x": "Neredeyse bedava denecek kadar ucuz olan şeyler için söylenir. Eskiden su, çeşmeden parasız alınırdı.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Eskiden çeşmeden su almak kaç paraydı?",
+   "k": "Damacana fiyatını görünce bu deyimi bir düşündüm 🤔",
+   "id": "q261"
+  },
+  {
+   "c": "kelime",
+   "d": 2,
+   "q": "\"Bakkal\" kelimesi Arapçada ilk olarak kime denirdi?",
+   "o": [
+    "Kasaba",
+    "Sebze satana",
+    "Fırıncıya",
+    "Terziye"
+   ],
+   "a": 1,
+   "x": "Arapça bakl \"sebze, yeşillik\" demektir; bakkal da sebze satan kişiydi. Zamanla her şeyi satan mahalle dükkânı oldu.",
+   "s": "Nişanyan Sözlük",
+   "h": "Yeşillik satardı.",
+   "k": "Mahalle bakkalı hâlâ her derde deva 🥬",
+   "id": "q262"
+  },
+  {
+   "c": "butce",
+   "d": 3,
+   "q": "Maaşın %30 arttı ama fiyatlar %40 arttı. Alım gücün ne oldu?",
+   "o": [
+    "Arttı",
+    "Aynı kaldı",
+    "Azaldı",
+    "İki katına çıktı"
+   ],
+   "a": 2,
+   "x": "Cebine giren para çoğaldı ama fiyatlar daha hızlı arttı: 1,30 ÷ 1,40 ≈ 0,93, yani yaklaşık %7 daha az şey alabilirsin.",
+   "s": "Basit hesap",
+   "h": "Hangisi daha hızlı arttı?",
+   "k": "Cüzdan şişti ama sepet küçüldü 🛒",
+   "id": "q263"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "Kanada'nın 1 dolarlık madeni parasına neden \"loonie\" denir?",
+   "o": [
+    "Ay'a benzediği için",
+    "Üzerindeki dalgıç kuşu (loon) yüzünden",
+    "Tasarımcısının adı olduğu için",
+    "Çok hafif olduğu için"
+   ],
+   "a": 1,
+   "x": "Paranın üzerinde loon adlı bir göl kuşu vardır. 2 dolarlık da çıkınca ona \"toonie\" dendi!",
+   "s": "Kanada Kraliyet Darphanesi",
+   "h": "Üstünde bir hayvan resmi var.",
+   "k": "Bizimkine de \"kesecik\" desek? 🐿️",
+   "id": "q264"
+  },
+  {
+   "c": "altin",
+   "d": 5,
+   "q": "Bir ton saf altın yaklaşık ne büyüklükte bir küp eder?",
+   "o": [
+    "Kenarı 37 cm",
+    "Kenarı 1 metre",
+    "Kenarı 2 metre",
+    "Kenarı 10 cm"
+   ],
+   "a": 0,
+   "x": "Altın çok yoğundur: 1 ton yalnızca 52 litre kadar yer tutar, yani kenarı yaklaşık 37 cm olan bir küp. Otomobil ağırlığında bir tabure!",
+   "s": "Altının yoğunluğu: 19,3 g/cm³",
+   "h": "Düşündüğünden çok daha küçük.",
+   "k": "Tabure diye oturulur ama taşınmaz 😄",
+   "id": "q265"
+  },
+  {
+   "c": "butce",
+   "d": 1,
+   "q": "Hangisi \"sabit gider\"dir?",
+   "o": [
+    "Sinema bileti",
+    "Kira",
+    "Hediye",
+    "Tatil"
+   ],
+   "a": 1,
+   "x": "Her ay benzer tutarda ve düzenli çıkan paraya sabit gider denir: kira, internet, aidat gibi.",
+   "s": "Bütçe temel kavramları",
+   "h": "Her ay aynı gün kapıyı çalar.",
+   "k": "Adı sabit ama yılda bir zıplıyor 🏠",
+   "id": "q266"
+  },
+  {
+   "c": "deyim",
+   "d": 2,
+   "q": "\"Hazıra dağ dayanmaz\" ne anlatır?",
+   "o": [
+    "Dağlar yüksektir",
+    "Yerine koymadan harcanan para çabuk biter",
+    "Hazır yemek ucuzdur",
+    "Dağda para geçmez"
+   ],
+   "a": 1,
+   "x": "Ne kadar çok olursa olsun, üstüne koymadan harcanan birikim tükenir.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Sürekli alınıp yerine konmayan şeyi düşün.",
+   "k": "Kurabiye kutusu da böyle bitiyor 🍪",
+   "id": "q267"
+  },
+  {
+   "c": "dunya",
+   "d": 3,
+   "q": "ABD'nin 1 sentlik madeni parasında hangi başkan vardır?",
+   "o": [
+    "Washington",
+    "Lincoln",
+    "Jefferson",
+    "Kennedy"
+   ],
+   "a": 1,
+   "x": "Abraham Lincoln, 1909'dan beri 1 sentin üzerinde. Bu, doğumunun 100. yılı için basılmıştı.",
+   "s": "ABD Darphanesi",
+   "h": "Uzun şapkasıyla ünlü.",
+   "k": "En küçük parada en uzun başkan 🎩",
+   "id": "q268"
+  },
+  {
+   "c": "kelime",
+   "d": 4,
+   "q": "\"Lira\" kelimesi hangi Latince kelimeden gelir?",
+   "o": [
+    "Libra (terazi, ağırlık)",
+    "Liber (kitap)",
+    "Luna (ay)",
+    "Lyra (çalgı)"
+   ],
+   "a": 0,
+   "x": "Libra, Roma'da hem terazi hem de bir ağırlık ölçüsüydü. İngiliz sterlininin £ işareti de aynı kelimenin L harfidir!",
+   "s": "Nişanyan Sözlük",
+   "h": "Pazarda tartıda kullanılır.",
+   "k": "Terazi burcu gibi dengeli bir para ⚖️",
+   "id": "q269"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "Antik Atina'nın ünlü gümüş paralarında hangi hayvan vardı?",
+   "o": [
+    "Aslan",
+    "Kartal",
+    "Baykuş",
+    "At"
+   ],
+   "a": 2,
+   "x": "Atina'nın gümüş paralarında baykuş bulunurdu; halk arasında bu paralara \"baykuş\" bile denirdi. Bugün Yunanistan'ın 1 euroluk madeni parasında aynı baykuş var!",
+   "s": "Britannica",
+   "h": "Geceleri uyumaz, bilgeliğin simgesidir.",
+   "k": "Gece harcama yapanları izliyor 🦉",
+   "id": "q270"
+  },
+  {
+   "c": "kelime",
+   "d": 1,
+   "q": "\"Kupon\" kelimesi Fransızcada hangi işle ilgilidir?",
+   "o": [
+    "Kesmek",
+    "Toplamak",
+    "Yazmak",
+    "Saymak"
+   ],
+   "a": 0,
+   "x": "Fransızca couper \"kesmek\" fiilinden gelir: kupon, kesilip ayrılan parçadır. Gazeteden kesilen kuponlar tam da bu!",
+   "s": "Nişanyan Sözlük",
+   "h": "Bunun için makas gerekir.",
+   "k": "Bir dönem bütün ansiklopediler kuponlaydı ✂️",
+   "id": "q271"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "\"3 al 2 öde\" kampanyası ürün başına yaklaşık yüzde kaç indirim demektir?",
+   "o": [
+    "%50",
+    "%33",
+    "%25",
+    "%20"
+   ],
+   "a": 1,
+   "x": "Üç ürüne iki ürün parası ödersin: üçte bir, yani yaklaşık %33 indirim. Tabii üçüne de ihtiyacın varsa!",
+   "s": "Basit hesap",
+   "h": "Üçte biri bedava.",
+   "k": "Üç şampuan alınca saç da üç kat uzamıyor 😅",
+   "id": "q272"
+  },
+  {
+   "c": "altin",
+   "d": 3,
+   "q": "18 ayar bir altın bilezikte altın oranı yüzde kaçtır?",
+   "o": [
+    "%50",
+    "%75",
+    "%90",
+    "%18"
+   ],
+   "a": 1,
+   "x": "24 parçadan 18'i altındır: 18 ÷ 24 = %75. Kalanı bakır ve gümüş gibi metallerdir; bileziği sertleştirir.",
+   "s": "Darphane",
+   "h": "18'i 24'e böl.",
+   "k": "Kalan %25 de sağlamlık payı 💪",
+   "id": "q273"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "Azteklerde alışverişte para gibi kullanılan tohum hangisiydi?",
+   "o": [
+    "Mısır tanesi",
+    "Kakao çekirdeği",
+    "Kahve çekirdeği",
+    "Ayçekirdeği"
+   ],
+   "a": 1,
+   "x": "Kakao çekirdekleriyle yiyecek, kumaş ve hizmet alınabiliyordu. Yani paralarını eritip içebiliyorlardı!",
+   "s": "Britannica",
+   "h": "Çikolatanın ham maddesi.",
+   "k": "Paramı yedim lafının gerçeği buymuş 🍫",
+   "id": "q274"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "\"Florin\" adlı para adını hangi şehirden alır?",
+   "o": [
+    "Frankfurt",
+    "Floransa",
+    "Filibe",
+    "Flandre"
+   ],
+   "a": 1,
+   "x": "Floransa 1252'de üzerinde zambak olan altın florini bastı. Para o kadar güvenilirdi ki pek çok ülke kendi florinini çıkardı.",
+   "s": "Britannica",
+   "h": "İtalya'da, Rönesans'ın kalbi.",
+   "k": "Şehrin adı para olmuş, ne reklam ama 🌸",
+   "id": "q275"
+  },
+  {
+   "c": "deyim",
+   "d": 1,
+   "q": "\"Har vurup harman savurmak\" ne demektir?",
+   "o": [
+    "Tarla sürmek",
+    "Düşüncesizce, bol bol harcamak",
+    "Çok çalışmak",
+    "Hasadı beklemek"
+   ],
+   "a": 1,
+   "x": "Elindeki parayı hesapsızca harcamak, israf etmek anlamına gelir.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Rüzgârda savrulan buğdayı düşün.",
+   "k": "Rüzgâr esince harman gider, etiket gelince maaş 🌾",
+   "id": "q276"
+  },
+  {
+   "c": "kelime",
+   "d": 2,
+   "q": "\"Garanti\" kelimesi Türkçeye hangi dilden geçti?",
+   "o": [
+    "Fransızca",
+    "Rusça",
+    "Farsça",
+    "Japonca"
+   ],
+   "a": 0,
+   "x": "Fransızca garantie kelimesinden gelir: güvence demektir.",
+   "s": "Nişanyan Sözlük",
+   "h": "Kur ve fiş ile aynı ülkeden.",
+   "k": "Garanti belgesini saklayan kazanır 📄",
+   "id": "q277"
+  },
+  {
+   "c": "butce",
+   "d": 3,
+   "q": "Türkiye'de yeni alınan ürünlerin garantisi en az kaç yıldır?",
+   "o": [
+    "6 ay",
+    "1 yıl",
+    "2 yıl",
+    "5 yıl"
+   ],
+   "a": 2,
+   "x": "Garanti belgesi verilmesi zorunlu ürünlerde süre teslimden itibaren en az 2 yıldır. Fişi ya da faturayı saklamak işini kolaylaştırır.",
+   "s": "Garanti Belgesi Yönetmeliği",
+   "h": "Bir yıldan çok, beşten az.",
+   "k": "Bozulmak için hep 2 yıl 1 günü bekliyorlar 🙃",
+   "id": "q278"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "Peru'nun para birimi \"sol\" İspanyolcada ne demektir?",
+   "o": [
+    "Güneş",
+    "Tuz",
+    "Toprak",
+    "Deniz"
+   ],
+   "a": 0,
+   "x": "Sol, İspanyolca \"güneş\" demektir. İnkaların ülkesine yakışan bir ad!",
+   "s": "Britannica",
+   "h": "Sabah doğar, akşam batar.",
+   "k": "Cebinde güneş taşımak ne güzel ☀️",
+   "id": "q279"
+  },
+  {
+   "c": "altin",
+   "d": 5,
+   "q": "14 ayar altının üzerinde neden \"585\" yazar?",
+   "o": [
+    "Gram fiyatı",
+    "Bin parçada 585'i altın",
+    "Üretim yılı",
+    "Kuyumcu numarası"
+   ],
+   "a": 1,
+   "x": "14 ÷ 24 ≈ 0,585. Yani 1.000 gramının 585 gramı saf altındır. 18 ayarda 750, 22 ayarda 916 yazar.",
+   "s": "Darphane",
+   "h": "14'ü 24'e bölmeyi dene.",
+   "k": "Küpemin arkasındaki sır çözüldü 🔍",
+   "id": "q280"
+  },
+  {
+   "c": "butce",
+   "d": 1,
+   "q": "Üç arkadaşın yemek hesabı 1.350 ₺ geldi. Eşit bölüşürlerse kişi başı ne düşer?",
+   "o": [
+    "400 ₺",
+    "450 ₺",
+    "500 ₺",
+    "350 ₺"
+   ],
+   "a": 1,
+   "x": "1.350 ÷ 3 = 450 ₺. Hesabı bölüşmek arkadaşlığı da bütçeyi de korur.",
+   "s": "Basit hesap",
+   "h": "Üçle çarpınca 1.350 eden sayı.",
+   "k": "\"Ben sadece su içtim\" diyen hep aynı kişi 😄",
+   "id": "q281"
+  },
+  {
+   "c": "kelime",
+   "d": 2,
+   "q": "\"Mağaza\" kelimesi aslında hangi kelimeyle akrabadır?",
+   "o": [
+    "Mahzen",
+    "Magazin",
+    "İkisiyle de",
+    "Hiçbiriyle"
+   ],
+   "a": 2,
+   "x": "Arapça mahzen (depo) Avrupa dillerine geçti: magazin ve mağaza oldu. Dergiye \"magazin\" denmesi de \"bilgi deposu\" fikrinden gelir!",
+   "s": "Nişanyan Sözlük",
+   "h": "Depo anlamında bir kelime dünyayı dolaşmış.",
+   "k": "Kelime tatile gitmiş, iki isimle dönmüş 🧳",
+   "id": "q282"
+  },
+  {
+   "c": "deyim",
+   "d": 3,
+   "q": "\"Bol keseden atmak\" ne demektir?",
+   "o": [
+    "Çok para bağışlamak",
+    "Tutamayacağı sözler vermek",
+    "Kese dikmek",
+    "Borç ödemek"
+   ],
+   "a": 1,
+   "x": "Ölçüsüz vaatlerde bulunmak anlamına gelir: söz bedava olunca kese de bol olur.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Söz vermek bedava…",
+   "k": "Kesecik \"yarın spora başlıyorum\" derken 🏃",
+   "id": "q283"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "Kenya'da 2007'de başlayan ve cep telefonuyla para göndermeyi yaygınlaştıran \"M-Pesa\"daki \"pesa\" ne demek?",
+   "o": [
+    "Para",
+    "Telefon",
+    "Hızlı",
+    "Köprü"
+   ],
+   "a": 0,
+   "x": "Svahili dilinde pesa \"para\" demektir, M ise mobil. Banka hesabı olmayan milyonlarca kişi SMS ile para gönderebildi.",
+   "s": "Britannica",
+   "h": "En basit cevap doğru olabilir.",
+   "k": "SMS ile para gelse her mesajı okurdum 📱",
+   "id": "q284"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "Hollanda'nın aslan resimli gümüş parasına Osmanlı'da ne denirdi?",
+   "o": [
+    "Kartal kuruş",
+    "Esedî (aslanlı) kuruş",
+    "Tilki akçe",
+    "Lale altını"
+   ],
+   "a": 1,
+   "x": "Üzerindeki aslan yüzünden esedî ya da aslanlı kuruş denirdi. Esed, Arapça aslan demektir. 17. yüzyılda çok yaygındı.",
+   "s": "Ş. Pamuk, Osmanlı İmparatorluğu'nun Parasal Tarihi",
+   "h": "Ormanın kralı.",
+   "k": "Cebinde aslan besleyenler varmış 🦁",
+   "id": "q285"
+  },
+  {
+   "c": "kelime",
+   "d": 1,
+   "q": "\"Etiket\" kelimesi hangi dilden gelir?",
+   "o": [
+    "Fransızca",
+    "Arapça",
+    "Farsça",
+    "Çince"
+   ],
+   "a": 0,
+   "x": "Fransızca étiquette kelimesinden gelir. Aynı kelime \"görgü kuralları\" anlamına da gelir.",
+   "s": "Nişanyan Sözlük",
+   "h": "Kupon ile aynı ülkeden.",
+   "k": "Önce etikete, sonra çantana bak 🏷️",
+   "id": "q286"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "Aylık 150 ₺'lik üç aboneliğin yıllık toplamı ne eder?",
+   "o": [
+    "1.800 ₺",
+    "3.600 ₺",
+    "5.400 ₺",
+    "4.500 ₺"
+   ],
+   "a": 2,
+   "x": "150 × 3 = 450 ₺ ayda; 450 × 12 = 5.400 ₺ yılda. Aboneliklerin gerçek yüzü yıllık toplamdadır.",
+   "s": "Basit hesap",
+   "h": "Önce bir ayı bul, sonra 12 ile çarp.",
+   "k": "İzlemediğim diziye bir yıl para vermişim 📺",
+   "id": "q287"
+  },
+  {
+   "c": "altin",
+   "d": 3,
+   "q": "Bütün metaller içinde elektriği en iyi ileten hangisidir?",
+   "o": [
+    "Altın",
+    "Gümüş",
+    "Demir",
+    "Kurşun"
+   ],
+   "a": 1,
+   "x": "Birinci gümüş, ardından bakır, sonra altın gelir. Kablolarda bakır kullanılmasının nedeni çok daha ucuz olmasıdır.",
+   "s": "Britannica",
+   "h": "Altın değil, onun yol arkadaşı.",
+   "k": "Gümüş kablo… prize takınca zengin olursun 🔌",
+   "id": "q288"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "Rumen parası \"ley\" (leu) ne anlama gelir?",
+   "o": [
+    "Aslan",
+    "Kurt",
+    "Kral",
+    "Yıldız"
+   ],
+   "a": 0,
+   "x": "Leu, Rumence aslan demektir; adını üzerinde aslan olan eski Hollanda paralarından alır.",
+   "s": "Britannica",
+   "h": "Dünkü son soruyu hatırla 🦁",
+   "k": "Aslanlı kuruş Romanya'da yaşamaya devam ediyor!",
+   "id": "q289"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "Türkiye'de yeni harflerle basılan ilk banknot hangi yıl çıktı?",
+   "o": [
+    "1928",
+    "1933",
+    "1937",
+    "1950"
+   ],
+   "a": 2,
+   "x": "İlk Cumhuriyet banknotları 1927'de eski yazıyla çıkmıştı. Yeni harfli ilk banknot olan 5 lira 1937'de dolaşıma girdi.",
+   "s": "TCMB",
+   "h": "Harf devriminden dokuz yıl sonra.",
+   "k": "Banknotun harf dersi biraz uzun sürmüş 📚",
+   "id": "q290"
+  },
+  {
+   "c": "deyim",
+   "d": 1,
+   "q": "\"Taşıma su ile değirmen dönmez\" ne anlatır?",
+   "o": [
+    "Su pahalıdır",
+    "Sürekli dışarıdan destekle iş yürümez",
+    "Değirmen eskidir",
+    "Yağmur beklenmelidir"
+   ],
+   "a": 1,
+   "x": "Kendi kaynağı olmayan iş, başkasının desteğiyle uzun süre ayakta kalamaz. Bütçede de öyle: borçla dönen çark yorulur.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Suyu kovayla taşıdığını düşün.",
+   "k": "Kovayla su taşımak spor sayılır ama 💦",
+   "id": "q291"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "200 ₺'lik ürün 250 ₺ oldu. Zam oranı yüzde kaç?",
+   "o": [
+    "%50",
+    "%20",
+    "%25",
+    "%40"
+   ],
+   "a": 2,
+   "x": "Artış 50 ₺; 50 ÷ 200 = %25. Zam oranı hep eski fiyata göre hesaplanır.",
+   "s": "Basit hesap",
+   "h": "Artışı eski fiyata böl.",
+   "k": "50 lira zam gelince \"%50\" sananlara selam 👋",
+   "id": "q292"
+  },
+  {
+   "c": "kelime",
+   "d": 3,
+   "q": "\"Kapital\" (sermaye) kelimesinin Latince kökü \"caput\" ne demektir?",
+   "o": [
+    "El",
+    "Baş",
+    "Ayak",
+    "Kalp"
+   ],
+   "a": 1,
+   "x": "Caput \"baş\" demektir. Farsçadan gelen \"sermaye\" de \"baş mal\" anlamındadır: iki dil aynı fikri bulmuş!",
+   "s": "Nişanyan Sözlük",
+   "h": "Şapka nereye takılır?",
+   "k": "Baş başa verince sermaye oluyor 🧠",
+   "id": "q293"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "Bitcoin'in toplam sayısı en çok kaç olabilir?",
+   "o": [
+    "Sınırsız",
+    "21 milyon",
+    "100 milyon",
+    "1 milyar"
+   ],
+   "a": 1,
+   "x": "Yazılımındaki kural gereği en çok 21 milyon bitcoin üretilebilir. Yeni üretim yaklaşık dört yılda bir yarıya iner.",
+   "s": "Bitcoin teknik belgeleri",
+   "h": "Yirmi küsur milyon.",
+   "k": "Konser bileti gibi, sayısı belli 🎫",
+   "id": "q294"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "İnsanların bilinen en eski yazılarının önemli bir kısmı ne içindi?",
+   "o": [
+    "Aşk mektubu",
+    "Mal ve tahıl kaydı",
+    "Masal",
+    "Yemek tarifi"
+   ],
+   "a": 1,
+   "x": "Mezopotamya'daki ilk kil tabletlerin çoğu tahıl, hayvan ve işçi ödemelerinin kaydıdır. Yani yazı biraz da bütçe tutmak için doğdu!",
+   "s": "Britannica",
+   "h": "Şu an bu uygulamada yaptığın şey.",
+   "k": "5.000 yıl önce de \"giderleri yazdın mı?\" diyorlardı 📝",
+   "id": "q295"
+  },
+  {
+   "c": "kelime",
+   "d": 1,
+   "q": "\"Avans\" ne demektir?",
+   "o": [
+    "Önden verilen para",
+    "Ceza parası",
+    "İndirim",
+    "Hediye"
+   ],
+   "a": 0,
+   "x": "Fransızca avance \"ilerleme, öne alma\" demektir: ileride hak edilecek paranın önden verilmesi.",
+   "s": "Nişanyan Sözlük",
+   "h": "Zamanından önce gelir.",
+   "k": "Avans gelince sevinir, ay sonunda üzülürsün 😅",
+   "id": "q296"
+  },
+  {
+   "c": "dunya",
+   "d": 2,
+   "q": "Euro madeni paralarının özelliği nedir?",
+   "o": [
+    "Hepsi aynıdır",
+    "Bir yüzü ülkeye göre değişir",
+    "Tek ülkede basılır",
+    "Hepsi altındır"
+   ],
+   "a": 1,
+   "x": "Bir yüzü ortaktır, diğer yüzünü her ülke kendi tasarlar. Yine de hepsi bütün euro ülkelerinde geçer.",
+   "s": "Avrupa Merkez Bankası",
+   "h": "Ön ve arka yüzünü düşün.",
+   "k": "Cebinde küçük bir Avrupa turu 🗺️",
+   "id": "q297"
+  },
+  {
+   "c": "butce",
+   "d": 3,
+   "q": "İnternetten aldığın üründen Türkiye'de kaç gün içinde vazgeçebilirsin (cayma hakkı)?",
+   "o": [
+    "3 gün",
+    "7 gün",
+    "14 gün",
+    "30 gün"
+   ],
+   "a": 2,
+   "x": "Mesafeli satışlarda teslimden itibaren 14 gün içinde gerekçe göstermeden cayma hakkın vardır. Kişiye özel ürünler gibi bazı istisnalar bulunur.",
+   "s": "Mesafeli Sözleşmeler Yönetmeliği",
+   "h": "Tam iki hafta.",
+   "k": "Ekranda güzeldi, bende farklı durdu diyenlere 👗",
+   "id": "q298"
+  },
+  {
+   "c": "altin",
+   "d": 4,
+   "q": "Beyaz altın nasıl elde edilir?",
+   "o": [
+    "Beyaz madenden çıkar",
+    "Altına palladyum gibi beyaz metaller katılır",
+    "Altın boyanır",
+    "Altın dondurulur"
+   ],
+   "a": 1,
+   "x": "Saf altın her zaman sarıdır. Palladyum, gümüş ya da nikel katılınca rengi açılır; çoğu kez rodyumla da kaplanır.",
+   "s": "Britannica",
+   "h": "Bir karışım (alaşım).",
+   "k": "Altın da bazen imaj değiştiriyor 💍",
+   "id": "q299"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "Bugünkü Bolivya'da bulunan ve bir dönem dünyanın en büyük gümüş kaynağı olan dağ hangisidir?",
+   "o": [
+    "Cerro Rico (Potosí)",
+    "Everest",
+    "Kilimanjaro",
+    "Vezüv"
+   ],
+   "a": 0,
+   "x": "16. ve 17. yüzyıllarda dünyadaki gümüşün büyük kısmı Potosí'deki \"Zengin Dağ\"dan çıktı ve pesolarla bütün dünyaya yayıldı.",
+   "s": "Britannica",
+   "h": "Adı İspanyolca \"Zengin Dağ\".",
+   "k": "Zengin Dağ… soyadımı değiştirsem mi 🏔️",
+   "id": "q300"
+  },
+  {
+   "c": "butce",
+   "d": 1,
+   "q": "Haftada 5 gün 90 ₺'ye kahve içen biri 4 haftada ne kadar harcar?",
+   "o": [
+    "900 ₺",
+    "1.350 ₺",
+    "1.800 ₺",
+    "2.700 ₺"
+   ],
+   "a": 2,
+   "x": "90 × 5 = 450 ₺ haftada; dört haftada 1.800 ₺. Kahve suçlu değil, ama hesabını bilmek güzel.",
+   "s": "Basit hesap",
+   "h": "Önce bir haftayı hesapla.",
+   "k": "Kahveme dokunmayın, sadece bilgi olsun ☕",
+   "id": "q301"
+  },
+  {
+   "c": "deyim",
+   "d": 2,
+   "q": "\"İğneyle kuyu kazmak\" ne demektir?",
+   "o": [
+    "Dikiş dikmek",
+    "Zor bir işi sabırla, azar azar yapmak",
+    "Boş yere uğraşmak",
+    "Su aramak"
+   ],
+   "a": 1,
+   "x": "Kısıtlı imkânla, büyük sabırla bir işi başarmaya çalışmaktır. Birikim yapmak da biraz böyledir.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "İğne küçük, kuyu derin.",
+   "k": "Yavaş yavaş ama derine iniyoruz 🪡",
+   "id": "q302"
+  },
+  {
+   "c": "kelime",
+   "d": 3,
+   "q": "\"Sıfır\" kelimesinin Arapça aslı ne anlama gelir?",
+   "o": [
+    "Boş",
+    "Son",
+    "Yuvarlak",
+    "Başlangıç"
+   ],
+   "a": 0,
+   "x": "Arapça sıfr \"boş\" demektir. Aynı kelime Avrupa'ya gidince İngilizcede hem zero hem cipher (şifre) oldu!",
+   "s": "Nişanyan Sözlük",
+   "h": "Ay sonu cüzdanın hâli 😄",
+   "k": "Boş ama yanına geldiği sayıyı on katına çıkarıyor 😎",
+   "id": "q303"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "Bir milyar saniye yaklaşık ne kadar süre eder?",
+   "o": [
+    "32 gün",
+    "1 yıl",
+    "32 yıl",
+    "100 yıl"
+   ],
+   "a": 2,
+   "x": "Bir milyon saniye yaklaşık 11,5 gün, bir milyar saniye ise yaklaşık 32 yıldır. Milyon ile milyar arasındaki fark işte bu kadar büyük!",
+   "s": "Basit hesap",
+   "h": "Bir milyon saniye 11,5 gün eder.",
+   "k": "Milyarder olmak için 32 yıl saymak lazımmış ⏳",
+   "id": "q304"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "Çin'in eski madeni paralarının ortasında neden kare bir delik vardı?",
+   "o": [
+    "Moda olduğu için",
+    "İpe dizip taşımak için",
+    "Rüzgârda ses çıksın diye",
+    "Delik parayı ucuzlatırdı"
+   ],
+   "a": 1,
+   "x": "Paralar iplere dizilerek yüzlerce adet birden taşınır ve sayılırdı. Kare delik, üretim sırasında kenarları törpülemeyi de kolaylaştırırdı.",
+   "s": "Britannica",
+   "h": "O dönemde cüzdan yoktu.",
+   "k": "Cüzdan yerine ip: minimalist yaşam 🧵",
+   "id": "q305"
+  },
+  {
+   "c": "kelime",
+   "d": 1,
+   "q": "\"Abone\" kelimesi hangi dilden gelir?",
+   "o": [
+    "Fransızca",
+    "Türkçe",
+    "İtalyanca",
+    "Rumca"
+   ],
+   "a": 0,
+   "x": "Fransızca abonné: bir hizmeti belli süre için önceden isteyen kişi.",
+   "s": "Nişanyan Sözlük",
+   "h": "Garanti ve avans ile aynı yerden.",
+   "k": "Fransızlar bizi her şeye abone etmiş 🥐",
+   "id": "q306"
+  },
+  {
+   "c": "deyim",
+   "d": 2,
+   "q": "\"Kılı kırk yarmak\" nasıl davranmaktır?",
+   "o": [
+    "Çok titiz ve ayrıntılı",
+    "Aceleci",
+    "Savurgan",
+    "Unutkan"
+   ],
+   "a": 0,
+   "x": "Bir işi en ince ayrıntısına kadar incelemek demektir. Sözleşme okurken tam gereken huy!",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Zaten incecik olanı kırka bölen biri…",
+   "k": "Fişteki kuruşu bulana kadar uyumayanlar 🔎",
+   "id": "q307"
+  },
+  {
+   "c": "altin",
+   "d": 3,
+   "q": "Bronz (tunç) hangi iki metalin karışımıdır?",
+   "o": [
+    "Bakır ve kalay",
+    "Altın ve gümüş",
+    "Demir ve çinko",
+    "Gümüş ve kurşun"
+   ],
+   "a": 0,
+   "x": "Bakıra kalay katılınca çok daha sert olan tunç ortaya çıkar. Tarihteki Tunç Çağı adını bundan alır.",
+   "s": "Britannica",
+   "h": "Biri kızıl, diğeriyle eskiden tencere kaplanırdı.",
+   "k": "Üçüncülük madalyası da bir ekip işi 🥉",
+   "id": "q308"
+  },
+  {
+   "c": "butce",
+   "d": 4,
+   "q": "Fiyatı KDV dahil 120 ₺ olan üründe KDV %20 ise KDV'siz fiyat kaçtır?",
+   "o": [
+    "96 ₺",
+    "100 ₺",
+    "102 ₺",
+    "110 ₺"
+   ],
+   "a": 1,
+   "x": "120 ÷ 1,20 = 100 ₺. Sık yapılan hata 120'nin %20'sini düşmektir; oysa KDV, KDV'siz fiyata eklenir.",
+   "s": "Basit hesap",
+   "h": "Hangi sayının %20 fazlası 120 eder?",
+   "k": "96 diyenler, yalnız değilsiniz 🙋",
+   "id": "q309"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "\"Krezüs kadar zengin\" sözündeki Krezüs (Kroisos) hangi ülkenin kralıydı?",
+   "o": [
+    "Mısır",
+    "Lidya",
+    "Pers",
+    "Truva"
+   ],
+   "a": 1,
+   "x": "MÖ 6. yüzyılda bugünkü Manisa'daki Sardes'ten hüküm süren Lidya kralıydı. Altın ve gümüşü ayırıp ayrı ayrı para bastırdığı bilinir.",
+   "s": "Britannica",
+   "h": "Paranın doğduğu yer.",
+   "k": "Manisalılar gururla gülümsedi 😌",
+   "id": "q310"
+  },
+  {
+   "c": "butce",
+   "d": 1,
+   "q": "Hangi sigorta araç sahipleri için zorunludur?",
+   "o": [
+    "Kasko",
+    "Trafik sigortası",
+    "Cam sigortası",
+    "Seyahat sigortası"
+   ],
+   "a": 1,
+   "x": "Zorunlu trafik sigortası karşı tarafın zararını karşılar. Kasko ise isteğe bağlıdır ve kendi aracını da korur.",
+   "s": "Karayolları Trafik Kanunu",
+   "h": "Polis çevirince sorulan.",
+   "k": "Kasko ile karıştıran çok, ben dahil 🚗",
+   "id": "q311"
+  },
+  {
+   "c": "kelime",
+   "d": 2,
+   "q": "\"Tezgâh\" kelimesinin Farsça aslı neyle ilgilidir?",
+   "o": [
+    "El",
+    "Taş",
+    "Ağaç",
+    "Kapı"
+   ],
+   "a": 0,
+   "x": "Farsça dest \"el\", gâh \"yer\" demektir: destgâh, elin iş yaptığı yer. Zamanla tezgâh oldu.",
+   "s": "Nişanyan Sözlük",
+   "h": "İşini onunla yaparsın.",
+   "k": "Elin değdiği yer bereketlenir 🙌",
+   "id": "q312"
+  },
+  {
+   "c": "dunya",
+   "d": 3,
+   "q": "Dünyada dolaşımda en çok adedi bulunan ABD banknotu hangisidir?",
+   "o": [
+    "1 dolar",
+    "20 dolar",
+    "50 dolar",
+    "100 dolar"
+   ],
+   "a": 3,
+   "x": "2017'den beri 100 dolarlıklar 1 dolarlıkları geçti. Önemli bir kısmı ABD dışında, birikim olarak saklanıyor.",
+   "s": "ABD Merkez Bankası (Fed)",
+   "h": "Şaşırtıcı biçimde büyük olan.",
+   "k": "Herkeste varmış da ben mi görmedim? 😅",
+   "id": "q313"
+  },
+  {
+   "c": "deyim",
+   "d": 4,
+   "q": "\"Attığı taş ürküttüğü kurbağaya değmemek\" ne anlatır?",
+   "o": [
+    "Kurbağa sevmek",
+    "Harcanan emeğin kazanca değmemesi",
+    "İyi nişan almak",
+    "Suya taş atmak"
+   ],
+   "a": 1,
+   "x": "Elde edilen sonuç, harcanan çabaya ya da paraya değmiyorsa söylenir. 20 ₺ indirim için şehrin öbür ucuna gitmek gibi!",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Emek büyük, sonuç küçük.",
+   "k": "Üstelik kurbağa da kaçtı 🐸",
+   "id": "q314"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "ABD hangi yıl doların altına çevrilmesini durdurdu?",
+   "o": [
+    "1929",
+    "1945",
+    "1971",
+    "1999"
+   ],
+   "a": 2,
+   "x": "O tarihe kadar yabancı merkez bankaları dolarlarını sabit fiyattan altına çevirebiliyordu. 1971'den sonra paraların değeri birbirine göre serbestçe değişmeye başladı.",
+   "s": "Britannica",
+   "h": "Yetmişlerin başı.",
+   "k": "Dolar o gün altınla nişanı atmış 💔",
+   "id": "q315"
+  },
+  {
+   "c": "deyim",
+   "d": 1,
+   "q": "\"Dost ile ye, iç; alışveriş etme\" neyi öğütler?",
+   "o": [
+    "Dostla yemek yememeyi",
+    "Para işini dostluğa karıştırmamayı",
+    "Pazara gitmemeyi",
+    "Dost edinmemeyi"
+   ],
+   "a": 1,
+   "x": "Para konusu dostluğu zedeleyebilir. Yapılacaksa da en iyisi her şeyi baştan yazıya dökmek!",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Araya ne girince tatsızlık çıkabilir?",
+   "k": "Borç verdiğin dost, telefonu geç açıyor 📵",
+   "id": "q316"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "1 kilovatsaat (kWh) elektrik ne kadar kullanıma karşılık gelir?",
+   "o": [
+    "1.000 W'lık cihazı 1 saat çalıştırmak",
+    "1 ampulü 1 saat yakmak",
+    "Telefonu bir kez şarj etmek",
+    "Buzdolabını 1 yıl çalıştırmak"
+   ],
+   "a": 0,
+   "x": "1.000 watt × 1 saat = 1 kWh. 2.000 W'lık bir ısıtıcı bunu yarım saatte harcar.",
+   "s": "Elektrik enerjisi birimi",
+   "h": "\"Kilo\" bin demektir.",
+   "k": "Isıtıcıya bakışım değişti 🔥",
+   "id": "q317"
+  },
+  {
+   "c": "kelime",
+   "d": 3,
+   "q": "\"Kilo\" kelimesi Yunancada hangi sayıdan gelir?",
+   "o": [
+    "Yüz",
+    "Bin",
+    "On",
+    "Milyon"
+   ],
+   "a": 1,
+   "x": "Khilioi \"bin\" demektir: kilogram 1.000 gram, kilometre 1.000 metredir.",
+   "s": "Nişanyan Sözlük",
+   "h": "Bir kilometre kaç metre?",
+   "k": "Aldığım bir kilo aslında bin gramlık dert 😄",
+   "id": "q318"
+  },
+  {
+   "c": "altin",
+   "d": 4,
+   "q": "\"Platin\" adı İspanyolca \"platina\"dan gelir. Anlamı nedir?",
+   "o": [
+    "Küçük gümüş",
+    "Beyaz altın",
+    "Sert taş",
+    "Kral metali"
+   ],
+   "a": 0,
+   "x": "İspanyollar Güney Amerika'da bulduklarında bu metali gümüşün değersiz bir türü sanıp \"gümüşçük\" dediler. Bugün mücevher ve katalizörlerde aranan bir metal!",
+   "s": "Britannica",
+   "h": "\"Plata\" İspanyolca gümüş demek.",
+   "k": "Küçümseneni zaman haklı çıkarmış ✨",
+   "id": "q319"
+  },
+  {
+   "c": "dunya",
+   "d": 5,
+   "q": "Haiti'nin para birimi \"gourde\" ne demektir?",
+   "o": [
+    "Su kabağı",
+    "Balık",
+    "Hindistan cevizi",
+    "Deniz kabuğu"
+   ],
+   "a": 0,
+   "x": "Rivayete göre 19. yüzyıl başında kurutulmuş su kabağı değişim aracı olarak kullanılmıştı; para da adını ondan aldı.",
+   "s": "Britannica",
+   "h": "Bostanda yetişir, içi boşaltılıp kap yapılır.",
+   "k": "Cüzdanım kabak gibi demek burada iltifat 🎃",
+   "id": "q320"
+  },
+  {
+   "c": "kelime",
+   "d": 1,
+   "q": "\"Stok\" kelimesi hangi dilden gelir?",
+   "o": [
+    "İngilizce",
+    "Arapça",
+    "Farsça",
+    "İspanyolca"
+   ],
+   "a": 0,
+   "x": "İngilizce stock: eldeki, depodaki mal. İngilizcede hisse senedi anlamına da gelir.",
+   "s": "Nişanyan Sözlük",
+   "h": "Marketteki \"market\" ile aynı dilden.",
+   "k": "Evdeki tuvalet kâğıdı stoku benden sorulur 🧻",
+   "id": "q321"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "Aylık geliri 40.000 ₺ olan biri %10'unu biriktirirse yılda ne kadar eder?",
+   "o": [
+    "40.000 ₺",
+    "48.000 ₺",
+    "44.000 ₺",
+    "4.000 ₺"
+   ],
+   "a": 1,
+   "x": "Ayda 4.000 ₺, yılda 4.000 × 12 = 48.000 ₺: bir aylık gelirden fazla!",
+   "s": "Basit hesap",
+   "h": "Önce bir ayı bul.",
+   "k": "On üçüncü maaşı kendine vermek gibi 🎉",
+   "id": "q322"
+  },
+  {
+   "c": "deyim",
+   "d": 3,
+   "q": "Paranın \"suyunu çekmesi\" ne demektir?",
+   "o": [
+    "Islanması",
+    "Azalıp bitmeye yüz tutması",
+    "Değerlenmesi",
+    "Kaybolması"
+   ],
+   "a": 1,
+   "x": "Para ya da iş tükenmek üzereyken söylenir: tencerede suyu biten yemek gibi.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Ocakta unutulan tencere.",
+   "k": "Ayın 25'inde herkesin tenceresi aynı 🍲",
+   "id": "q323"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "Emlak temalı ünlü bir kutu oyununun atası sayılan \"The Landlord's Game\"i 1904'te kim patentledi?",
+   "o": [
+    "Elizabeth Magie",
+    "Marie Curie",
+    "Thomas Edison",
+    "Henry Ford"
+   ],
+   "a": 0,
+   "x": "Elizabeth Magie oyunu, mülkün tek elde toplanmasının sonuçlarını eğlenceli biçimde göstermek için tasarlamıştı.",
+   "s": "Britannica",
+   "h": "Bir kadın mucit.",
+   "k": "Kira isteyen kuzenlerin sorumlusu bulundu 🎲",
+   "id": "q324"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "Babil'in Hammurabi yasalarında faizle ilgili ne vardı?",
+   "o": [
+    "Faiz üst sınırı",
+    "Faiz zorunluluğu",
+    "Hiçbir şey",
+    "Yalnızca altınla ödeme şartı"
+   ],
+   "a": 0,
+   "x": "Yaklaşık 3.750 yıl önce tahıl ve gümüş borçları için azami oranlar belirlenmişti. Borçluyu korumak çok eski bir fikir!",
+   "s": "Britannica",
+   "h": "Bugün de kredi kartlarında olan bir şey.",
+   "k": "3.750 yıllık tüketici hakları 🏺",
+   "id": "q325"
+  },
+  {
+   "c": "deyim",
+   "d": 1,
+   "q": "\"Nerede hareket, orada bereket\" ne anlatır?",
+   "o": [
+    "Spor yapmayı",
+    "Çalışılan yerde kazanç olacağını",
+    "Dans etmeyi",
+    "Taşınmayı"
+   ],
+   "a": 1,
+   "x": "Çalışan, çaba gösteren kazanır demektir.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Oturduğun yerde bereket aranmaz.",
+   "k": "Kesecik kanepede bereket bekliyor 🛋️",
+   "id": "q326"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "Gıda ambalajındaki \"son tüketim tarihi\" (STT) geçerse ne yapılmalı?",
+   "o": [
+    "Yine de yenir",
+    "Tüketilmemeli",
+    "Dondurulup yenir",
+    "Kaynatılıp yenir"
+   ],
+   "a": 1,
+   "x": "STT çabuk bozulan gıdalarda güvenlik sınırıdır. \"Tavsiye edilen tüketim tarihi\" (TETT) ise tazelik içindir; geçince ürün hemen bozulmuş sayılmaz.",
+   "s": "Türk Gıda Kodeksi",
+   "h": "Süt ve et gibi ürünlerde yazar.",
+   "k": "TETT ile STT'yi ayıran, israfı da azaltır 🥛",
+   "id": "q327"
+  },
+  {
+   "c": "kelime",
+   "d": 3,
+   "q": "\"Muhasebe\" kelimesi Arapçada ne anlatır?",
+   "o": [
+    "Karşılıklı hesaplaşma",
+    "Yazı yazma",
+    "Para basma",
+    "Depolama"
+   ],
+   "a": 0,
+   "x": "\"Hesap\" kökünden gelir: karşılıklı hesap görme. \"Vicdan muhasebesi\" de buradan!",
+   "s": "Nişanyan Sözlük",
+   "h": "İçinde \"hesap\" gizli.",
+   "k": "Gece yatakta yapılan muhasebe en zoru 🌙",
+   "id": "q328"
+  },
+  {
+   "c": "altin",
+   "d": 4,
+   "q": "Altın yaklaşık kaç derecede erir?",
+   "o": [
+    "232 °C",
+    "660 °C",
+    "1.064 °C",
+    "3.400 °C"
+   ],
+   "a": 2,
+   "x": "Altın 1.064 °C'de erir. Karşılaştırmak için: kalay 232, alüminyum 660, tungsten yaklaşık 3.400 °C'de erir.",
+   "s": "Britannica",
+   "h": "Binin biraz üstü.",
+   "k": "Kesecik'in çayı da o sıcaklıkta 🫖",
+   "id": "q329"
+  },
+  {
+   "c": "dunya",
+   "d": 5,
+   "q": "Kanada'nın 2007'de bastığı dev altın para kaç kilogramdı?",
+   "o": [
+    "1 kg",
+    "10 kg",
+    "100 kg",
+    "1.000 kg"
+   ],
+   "a": 2,
+   "x": "Yüzünde 1 milyon dolar yazan paranın çapı 53 cm, ağırlığı 100 kilogramdı ve %99,999 saflıktaydı. Yalnızca birkaç tane yapıldı.",
+   "s": "Kanada Kraliyet Darphanesi",
+   "h": "Üç basamaklı.",
+   "k": "Bozuk para diye uzatsam, üstünü kim verir? 😅",
+   "id": "q330"
+  },
+  {
+   "c": "butce",
+   "d": 1,
+   "q": "Hangisi para transferinde 7 gün 24 saat çalışır?",
+   "o": [
+    "FAST",
+    "Posta çeki",
+    "Banka şubesi",
+    "Hiçbiri"
+   ],
+   "a": 0,
+   "x": "Merkez Bankası'nın 2021'de açtığı FAST sistemiyle gece yarısı ya da bayramda bile para saniyeler içinde ulaşır (tutar sınırı vardır).",
+   "s": "TCMB",
+   "h": "Adı İngilizcede \"hızlı\" demek.",
+   "k": "Gece 3'te borç isteyenin bahanesi kalmadı 🌃",
+   "id": "q331"
+  },
+  {
+   "c": "deyim",
+   "d": 2,
+   "q": "\"Sağlam kazığa bağlamak\" ne demektir?",
+   "o": [
+    "Çit yapmak",
+    "İşi güvenceye almak",
+    "Borçlanmak",
+    "Hayvan beslemek"
+   ],
+   "a": 1,
+   "x": "Bir işi aksamayacak biçimde güvence altına almaktır: yazılı sözleşme ve saklanan fiş gibi.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Kaçmasın diye yapılır.",
+   "k": "Fişin fotoğrafını çek, kazık sağlam 📸",
+   "id": "q332"
+  },
+  {
+   "c": "kelime",
+   "d": 3,
+   "q": "\"Pul\" kelimesi Farsçada ve birçok Türk dilinde ne anlamda kullanılır?",
+   "o": [
+    "Para",
+    "Mektup",
+    "Balık",
+    "Kumaş"
+   ],
+   "a": 0,
+   "x": "Özbekçede ve Azerbaycan Türkçesinde \"pul\" para demektir. Bizdeki \"para pul\" ikilemesi de aynı anlamı iki kez söyler!",
+   "s": "Nişanyan Sözlük",
+   "h": "\"Para …\" diye başlayan ikilemeyi düşün.",
+   "k": "Para pul derken aslında para para diyormuşuz 💸",
+   "id": "q333"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "Hindistan banknotlarında kaç dilde yazı bulunur?",
+   "o": [
+    "2",
+    "5",
+    "17",
+    "50"
+   ],
+   "a": 2,
+   "x": "Hintçe ve İngilizcenin yanında küçük bir panelde 15 dilde daha tutar yazar: toplam 17 dil!",
+   "s": "Hindistan Merkez Bankası (RBI)",
+   "h": "Şaşırtıcı bir sayı.",
+   "k": "Banknot değil, küçük bir sözlük 📖",
+   "id": "q334"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "Türkiye'de altı sıfır atılmadan önce en büyük banknot kaç liraydı?",
+   "o": [
+    "1 milyon",
+    "5 milyon",
+    "10 milyon",
+    "20 milyon"
+   ],
+   "a": 3,
+   "x": "2001'de çıkan 20 milyon liralık banknot, 2005'te sıfırlar atılınca 20 YTL oldu.",
+   "s": "TCMB",
+   "h": "Bugünkü 20 liranın dedesi.",
+   "k": "Hepimiz bir ara milyonerdik 😎",
+   "id": "q335"
+  },
+  {
+   "c": "kelime",
+   "d": 1,
+   "q": "\"Veresiye\" almak ne demektir?",
+   "o": [
+    "Parasını sonra ödemek üzere almak",
+    "Bedava almak",
+    "Peşin almak",
+    "İade etmek"
+   ],
+   "a": 0,
+   "x": "\"Vermek\" fiilinden gelir: parası sonra verilecek alışveriş. Bakkal defterinin baş kelimesi!",
+   "s": "TDK Güncel Türkçe Sözlük",
+   "h": "Bakkal defterine yazılır.",
+   "k": "\"Yaz deftere\" cümlesinin resmî adı 📒",
+   "id": "q336"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "Bir gün 1 ₺, ertesi gün 2 ₺, sonra 3 ₺… 30 gün böyle kumbaraya atarsan toplam ne olur?",
+   "o": [
+    "165 ₺",
+    "300 ₺",
+    "465 ₺",
+    "900 ₺"
+   ],
+   "a": 2,
+   "x": "1'den 30'a kadar toplam: 30 × 31 ÷ 2 = 465 ₺. İlk gün 1 lirayla başladın, ay sonunda 465!",
+   "s": "Basit hesap",
+   "h": "İlk ve son günü topla, 15 ile çarp.",
+   "k": "Son günler biraz zorlanıyor ama değiyor 🐷",
+   "id": "q337"
+  },
+  {
+   "c": "deyim",
+   "d": 3,
+   "q": "\"Pireyi deve yapmak\" ne demektir?",
+   "o": [
+    "Küçük bir şeyi abartmak",
+    "Zengin olmak",
+    "Hayvan yetiştirmek",
+    "Ucuza almak"
+   ],
+   "a": 0,
+   "x": "Önemsiz bir olayı büyütmek anlamına gelir.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Biri minicik, öbürü kocaman.",
+   "k": "5 kuruş fark çıkınca ben 🐪",
+   "id": "q338"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "Kosta Rika'nın para birimi \"colón\" adını kimden alır?",
+   "o": [
+    "Kristof Kolomb",
+    "Napolyon",
+    "Marco Polo",
+    "Macellan"
+   ],
+   "a": 0,
+   "x": "Cristóbal Colón, Kristof Kolomb'un İspanyolcadaki adıdır.",
+   "s": "Britannica",
+   "h": "1492'de yola çıkan denizci.",
+   "k": "Yanlış yere varıp paraya adını vermek… başarı 🚢",
+   "id": "q339"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "13. yüzyılda Çin'deki kâğıt parayı Avrupalılara anlatan ünlü gezgin kimdi?",
+   "o": [
+    "Evliya Çelebi",
+    "Marco Polo",
+    "İbn Battuta",
+    "Vasco da Gama"
+   ],
+   "a": 1,
+   "x": "Marco Polo, dut ağacı kabuğundan yapılan paraları hayranlıkla anlattı. Avrupa'nın kendi banknotuna kavuşması için 350 yıldan fazla geçmesi gerekti.",
+   "s": "Britannica",
+   "h": "Venedikli.",
+   "k": "\"Kâğıtla alışveriş ediyorlar\" deyince kimse inanmamış 🍃",
+   "id": "q340"
+  },
+  {
+   "c": "deyim",
+   "d": 1,
+   "q": "\"Ucuz atlatmak\" ne demektir?",
+   "o": [
+    "İndirimden almak",
+    "Tehlikeyi az zararla geçirmek",
+    "Yüksek atlamak",
+    "Pazarlık yapmak"
+   ],
+   "a": 1,
+   "x": "Büyük bir zarardan küçük bir kayıpla kurtulmak anlamındadır.",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Burada satılan bir şey yok.",
+   "k": "Telefonu düşürüp ekranı sağlam bulmak 📱",
+   "id": "q341"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "LED ampul, aynı ışığı veren eski akkor ampule göre ne kadar az elektrik harcar?",
+   "o": [
+    "%10 kadar",
+    "%25 kadar",
+    "%75 ya da daha fazla",
+    "Aynı harcar"
+   ],
+   "a": 2,
+   "x": "Akkor ampul elektriğin çoğunu ısıya çevirir. LED en az %75 daha az harcar ve çok daha uzun dayanır.",
+   "s": "ABD Enerji Bakanlığı",
+   "h": "Fark sandığından büyük.",
+   "k": "Ampul değişince fatura da aydınlanıyor 💡",
+   "id": "q342"
+  },
+  {
+   "c": "kelime",
+   "d": 3,
+   "q": "\"Ambar\" kelimesi Türkçeye hangi dilden geçti?",
+   "o": [
+    "Farsça",
+    "Fransızca",
+    "İngilizce",
+    "Rusça"
+   ],
+   "a": 0,
+   "x": "Farsça anbār: tahıl ve eşya saklanan yer.",
+   "s": "Nişanyan Sözlük",
+   "h": "Sermaye ve peşin ile aynı dilden.",
+   "k": "Sincapların ilk icadı da ambardı 🌰",
+   "id": "q343"
+  },
+  {
+   "c": "altin",
+   "d": 4,
+   "q": "Bir çeyrek altının (1,75 g, 22 ayar) içinde yaklaşık kaç gram saf altın vardır?",
+   "o": [
+    "1,75 g",
+    "1,60 g",
+    "1,31 g",
+    "1,00 g"
+   ],
+   "a": 1,
+   "x": "1,75 × 22 ÷ 24 ≈ 1,60 gram. Kalanı bakır gibi metallerdir, altını sertleştirir.",
+   "s": "Darphane",
+   "h": "22'yi 24'e böl, 1,75 ile çarp.",
+   "k": "Kalan 0,15 gram da işçilikten değil, sağlamlıktan 😉",
+   "id": "q344"
+  },
+  {
+   "c": "dunya",
+   "d": 5,
+   "q": "Bulgaristan hangi yıl euro kullanmaya başladı?",
+   "o": [
+    "2007",
+    "2014",
+    "2023",
+    "2026"
+   ],
+   "a": 3,
+   "x": "Bulgaristan 1 Ocak 2026'da levayı bırakıp euroya geçti ve euro bölgesinin 21. üyesi oldu.",
+   "s": "Avrupa Merkez Bankası",
+   "h": "Çok yakın bir tarih.",
+   "k": "Kapı komşumuzun cüzdanı değişti 🇧🇬",
+   "id": "q345"
+  },
+  {
+   "c": "kelime",
+   "d": 1,
+   "q": "\"Market\" kelimesi Latince \"mercatus\"tan gelir. Ne demektir?",
+   "o": [
+    "Ticaret, pazar",
+    "Ekmek",
+    "Raf",
+    "Sepet"
+   ],
+   "a": 0,
+   "x": "Mercatus \"alım satım, pazar yeri\" demektir. Aynı kökten merchant (tüccar) kelimesi de gelir.",
+   "s": "Britannica",
+   "h": "İnsanların alıp sattığı yer.",
+   "k": "2.000 yıldır aynı kasada bekliyoruz 🛒",
+   "id": "q346"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "Televizyon kumandadan kapatılıp fişte kalırsa ne olur?",
+   "o": [
+    "Hiç elektrik harcamaz",
+    "Az da olsa harcamaya devam eder",
+    "Bozulur",
+    "Elektrik üretir"
+   ],
+   "a": 1,
+   "x": "Bekleme (stand-by) modunda küçük bir tüketim sürer. Tek cihazda az görünür, bütün ev ve bütün yıl toplanınca birikir.",
+   "s": "Enerji verimliliği rehberleri",
+   "h": "Kırmızı küçük ışık neden yanıyor?",
+   "k": "Uyurken bile harcayan bir ben değilmişim 😴",
+   "id": "q347"
+  },
+  {
+   "c": "dunya",
+   "d": 3,
+   "q": "Bugün her şeyi satan dev internet mağazası Amazon ilk olarak ne satıyordu?",
+   "o": [
+    "Ayakkabı",
+    "Kitap",
+    "Telefon",
+    "Oyuncak"
+   ],
+   "a": 1,
+   "x": "1995'te yalnızca kitap satan bir internet sitesi olarak açıldı.",
+   "s": "Britannica",
+   "h": "Rafta durur, sayfaları vardır.",
+   "k": "Kitapla başlayan yol nerelere gider 📚",
+   "id": "q348"
+  },
+  {
+   "c": "altin",
+   "d": 4,
+   "q": "1 Osmanlı altın lirası kaç kuruştu?",
+   "o": [
+    "10",
+    "40",
+    "100",
+    "500"
+   ],
+   "a": 2,
+   "x": "1844 düzenlemesiyle 1 altın lira 100 kuruş sayıldı. Bugün de 1 lira 100 kuruş!",
+   "s": "Ş. Pamuk, Osmanlı İmparatorluğu'nun Parasal Tarihi",
+   "h": "Bugünküyle aynı.",
+   "k": "Bazı şeyler hiç değişmiyor 🪙",
+   "id": "q349"
+  },
+  {
+   "c": "tarih",
+   "d": 5,
+   "q": "Telgraf şirketi Western Union 1871'de hangi hizmeti başlattı?",
+   "o": [
+    "Kredi kartı",
+    "Telgrafla para gönderme",
+    "İnternet bankacılığı",
+    "Posta pulu"
+   ],
+   "a": 1,
+   "x": "Parayı bir şehirde yatırıyor, telgraf haberiyle başka şehirde ödetiyorlardı. Bugünkü havalenin dedesi!",
+   "s": "Britannica",
+   "h": "Telgrafla başka ne gönderilebilir?",
+   "k": "Tık tık tık… \"Anne para yolla\" ⚡",
+   "id": "q350"
+  },
+  {
+   "c": "butce",
+   "d": 1,
+   "q": "100 ₺'lik üründe hangi kampanya daha kârlı?",
+   "o": [
+    "%30 indirim",
+    "25 ₺ indirim",
+    "İkisi aynı",
+    "\"2. ürün %20 indirimli\""
+   ],
+   "a": 0,
+   "x": "%30 indirimle 70 ₺, 25 ₺ indirimle 75 ₺ ödersin. İkinci ürüne %20 ise tek ürün alana hiçbir şey kazandırmaz.",
+   "s": "Basit hesap",
+   "h": "Her birinde kasada ne ödediğini hesapla.",
+   "k": "Büyük yazılan indirim her zaman büyük olmuyor 🔍",
+   "id": "q351"
+  },
+  {
+   "c": "kelime",
+   "d": 2,
+   "q": "\"Dükkân\" kelimesi Türkçeye hangi dilden geçti?",
+   "o": [
+    "Arapça",
+    "Fransızca",
+    "İtalyanca",
+    "Almanca"
+   ],
+   "a": 0,
+   "x": "Arapça dukkān kelimesinden gelir; eski dillerde üstünde mal satılan yüksekçe seki, tezgâh anlamı vardı.",
+   "s": "Nişanyan Sözlük",
+   "h": "Müşteri ve bakkal ile aynı dilden.",
+   "k": "Banka tezgâh, dükkân tezgâh: ticaret masada başlamış 🪑",
+   "id": "q352"
+  },
+  {
+   "c": "dunya",
+   "d": 3,
+   "q": "Tayland'ın para birimi hangisidir?",
+   "o": [
+    "Baht",
+    "Dong",
+    "Rupi",
+    "Won"
+   ],
+   "a": 0,
+   "x": "Baht eskiden bir ağırlık birimiydi (yaklaşık 15 gram gümüş). Dong Vietnam'ın, won Kore'nin parasıdır.",
+   "s": "Britannica",
+   "h": "Türkçe şansla ses benzerliği var.",
+   "k": "Bahtı açık olsun demek orada zenginlik duası 😄",
+   "id": "q353"
+  },
+  {
+   "c": "tarih",
+   "d": 4,
+   "q": "Orta Asya, Moğolistan ve Sibirya'da 19. yüzyıla kadar para gibi kullanılan içecek hangisiydi?",
+   "o": [
+    "Preslenmiş çay kalıpları",
+    "Kahve",
+    "Süt tozu",
+    "Kurutulmuş meyve"
+   ],
+   "a": 0,
+   "x": "Tuğla gibi preslenen çay kolay taşınır ve bozulmazdı. Gerekirse parçasını kırıp demleyebilirdin!",
+   "s": "Britannica",
+   "h": "Bizim de her gün içtiğimiz.",
+   "k": "Para üstünü bardağa alayım lütfen 🍵",
+   "id": "q354"
+  },
+  {
+   "c": "altin",
+   "d": 5,
+   "q": "Dünyada yıllık altın takı talebinde ilk iki sırayı genellikle hangi ülkeler alır?",
+   "o": [
+    "Çin ve Hindistan",
+    "ABD ve Kanada",
+    "Almanya ve Fransa",
+    "Brezilya ve Meksika"
+   ],
+   "a": 0,
+   "x": "İki kalabalık ülkenin düğün ve hediye gelenekleri altın takı talebini yükseltir; ikisi birlikte dünya talebinin yarısına yaklaşır.",
+   "s": "Dünya Altın Konseyi",
+   "h": "Dünyanın en kalabalık iki ülkesi.",
+   "k": "Düğün altını bir tek bizde sanıyordum 💛",
+   "id": "q355"
+  },
+  {
+   "c": "kelime",
+   "d": 1,
+   "q": "Bugün \"indirim günleri\" anlamında kullandığımız \"kampanya\" hangi dilden geldi?",
+   "o": [
+    "Fransızca",
+    "Arapça",
+    "Farsça",
+    "Yunanca"
+   ],
+   "a": 0,
+   "x": "Fransızca campagne \"kır, ova\" ve \"askerî sefer\" demekti. Bugün indirim seferine çıkıyoruz!",
+   "s": "Nişanyan Sözlük",
+   "h": "Etiket, kupon ve abone ile aynı yerden.",
+   "k": "İndirim sabahı mağaza önü de biraz sefere benziyor 🏃",
+   "id": "q356"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "Fiyatlar bir yılda %50 artarsa geçen yıl 100 ₺ olan sepet bu yıl kaç ₺ olur?",
+   "o": [
+    "105 ₺",
+    "125 ₺",
+    "150 ₺",
+    "200 ₺"
+   ],
+   "a": 2,
+   "x": "100 + 50 = 150 ₺. Enflasyon düşse bile fiyatlar düşmez, yalnızca daha yavaş artar.",
+   "s": "Basit hesap",
+   "h": "100'ün yarısını ekle.",
+   "k": "Sepet aynı sepet, fiş uzamış 🧾",
+   "id": "q357"
+  },
+  {
+   "c": "dunya",
+   "d": 3,
+   "q": "Bugün resmî olarak kullanılan para birimi sayısı yaklaşık kaçtır?",
+   "o": [
+    "50",
+    "100",
+    "180",
+    "500"
+   ],
+   "a": 2,
+   "x": "Birleşmiş Milletler'in tanıdığı yaklaşık 180 para birimi var. Bazı ülkeler ise başka bir ülkenin parasını kullanıyor.",
+   "s": "Birleşmiş Milletler verileri",
+   "h": "Ülke sayısından biraz az.",
+   "k": "Hepsinden birer tane… koleksiyon hayali 🌍",
+   "id": "q358"
+  },
+  {
+   "c": "tarih",
+   "d": 4,
+   "q": "İsveç'in 1644'te bastığı 10 dalerlik bakır levha para yaklaşık kaç kiloydu?",
+   "o": [
+    "200 gram",
+    "2 kg",
+    "20 kg",
+    "200 kg"
+   ],
+   "a": 2,
+   "x": "Yaklaşık 19,7 kilogramdı: tarihin en ağır paralarından biri. Bakırın değeri düşük olduğundan para koca bir levha oluyordu.",
+   "s": "Britannica",
+   "h": "Dolu bir valiz kadar.",
+   "k": "Bu parayla alışverişe değil, spor salonuna gidilir 🏋️",
+   "id": "q359"
+  },
+  {
+   "c": "dunya",
+   "d": 5,
+   "q": "İngiltere'nin 2021'de çıkan 50 sterlinlik banknotunda hangi bilim insanı var?",
+   "o": [
+    "Isaac Newton",
+    "Alan Turing",
+    "Charles Darwin",
+    "Stephen Hawking"
+   ],
+   "a": 1,
+   "x": "Bilgisayar biliminin öncülerinden Alan Turing. Banknot, onun doğum günü olan 23 Haziran'da dolaşıma girdi.",
+   "s": "İngiltere Merkez Bankası",
+   "h": "Bilgisayarların babalarından.",
+   "k": "Şifre çözen adam, paraya şifre olmuş 💻",
+   "id": "q360"
+  },
+  {
+   "c": "deyim",
+   "d": 1,
+   "q": "\"Az tamah çok ziyan getirir\" ne anlatır?",
+   "o": [
+    "Az yemek zararlıdır",
+    "Küçük bir açgözlülük büyük zarara yol açabilir",
+    "Çok çalışmak gerekir",
+    "Ucuz mal iyidir"
+   ],
+   "a": 1,
+   "x": "Küçük bir çıkar uğruna büyük kayba uğramayı anlatır. \"Kaçırılmayacak fırsat\" mesajlarında akla gelmeli!",
+   "s": "TDK Atasözleri ve Deyimler Sözlüğü",
+   "h": "Tamah, açgözlülük demektir.",
+   "k": "\"Hediye kazandınız\" mesajına tıklamıyoruz 🚫",
+   "id": "q361"
+  },
+  {
+   "c": "butce",
+   "d": 2,
+   "q": "Banka görevlisi olduğunu söyleyen biri telefonda SMS şifreni isterse ne yapmalısın?",
+   "o": [
+    "Söylemeli",
+    "Paylaşmayıp telefonu kapatmalı",
+    "Yarısını söylemeli",
+    "Mesajla göndermeli"
+   ],
+   "a": 1,
+   "x": "Bankalar şifreni ve SMS kodunu asla istemez. Kapat ve bankanı kartının arkasındaki numaradan kendin ara.",
+   "s": "Türkiye Bankalar Birliği",
+   "h": "Banka bu bilgiyi asla sormaz.",
+   "k": "Şifre diş fırçası gibi: paylaşılmaz 🪥",
+   "id": "q362"
+  },
+  {
+   "c": "kelime",
+   "d": 3,
+   "q": "\"Kelepir\" ne demektir?",
+   "o": [
+    "Değerinden ucuza bulunan mal",
+    "Bozuk mal",
+    "Eski ev",
+    "Çok pahalı mal"
+   ],
+   "a": 0,
+   "x": "Değerinin çok altında, fırsat sayılacak fiyata bulunan mal için söylenir.",
+   "s": "TDK Güncel Türkçe Sözlük",
+   "h": "Eski ilanlarda \"… daire\" diye geçerdi.",
+   "k": "Kelepir deyince Kesecik'in kulağı dikiliyor 🐿️",
+   "id": "q363"
+  },
+  {
+   "c": "dunya",
+   "d": 4,
+   "q": "ABD'nin 5 dolarlık banknotunun arkasında hangi yapı vardır?",
+   "o": [
+    "Beyaz Saray",
+    "Lincoln Anıtı",
+    "Özgürlük Heykeli",
+    "Golden Gate Köprüsü"
+   ],
+   "a": 1,
+   "x": "Ön yüzde Lincoln, arka yüzde Lincoln Anıtı bulunur. Beyaz Saray ise 20 dolarlıktadır.",
+   "s": "ABD Hazinesi",
+   "h": "Ön yüzdeki kişiyle ilgili.",
+   "k": "Önü de arkası da aynı kişi, torpil var 😄",
+   "id": "q364"
+  },
+  {
+   "c": "dunya",
+   "d": 5,
+   "q": "Nobel Ekonomi Ödülü ilk kez hangi yıl verildi?",
+   "o": [
+    "1901",
+    "1929",
+    "1969",
+    "1995"
+   ],
+   "a": 2,
+   "x": "Diğer Nobel ödülleri 1901'de başladı. Ekonomi ödülünü ise İsveç Merkez Bankası sonradan kurdu; ilki 1969'da verildi.",
+   "s": "Nobel Vakfı",
+   "h": "İnsanın Ay'a ayak bastığı yıl.",
+   "k": "Ay sonunu getirenlere de bir Nobel lütfen 🏅",
+   "id": "q365"
   }
  ],
  "intro": [
