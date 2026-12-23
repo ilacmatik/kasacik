@@ -70,6 +70,7 @@ def from_news(month: dt.date):
         print(f"uyarı: haberler: {e}", file=sys.stderr)
         return None
     pub = (month.replace(day=28) + dt.timedelta(days=4)).replace(day=1)  # açıklandığı ay
+    ay = AYLAR[month.month - 1]
     yearly, monthly = Counter(), Counter()
     for item in re.findall(r"<item>(.*?)</item>", xml, re.S):
         t = re.search(r"<title>(.*?)</title>", item, re.S)
@@ -91,7 +92,7 @@ def from_news(month: dt.date):
         ):
             if 10 <= num(v) <= 300:
                 yearly[num(v)] += 1
-        for v in re.findall(rf"(?:aylık(?: bazda)?|ayında)\s*(?:%|yüzde)\s*{NUM}", low):
+        for v in re.findall(rf"(?:aylık(?: bazda| enflasyon(?:u|unu)?| artış)?|ayında|ayda|{ay}(?: ayı)?'?(?:da|de|ta|te)?)\s*(?:%|yüzde)\s*{NUM}", low):
             if 0 <= num(v) <= 15:
                 monthly[num(v)] += 1
     if not yearly:
@@ -110,7 +111,8 @@ def main() -> int:
     with open(VERI, encoding="utf-8") as f:
         veri = json.load(f)
     enag = veri.get("enag") or []
-    if any(row[0] == key for row in enag):
+    # Aylık değer ilk gün bulunamadıysa (null) sonraki çalışmada yeniden aranır
+    if any(row[0] == key and len(row) > 2 and row[2] is not None for row in enag):
         print(f"{key} zaten var.")
         return 0
     found = from_site(month) or from_news(month)
@@ -118,6 +120,10 @@ def main() -> int:
         print(f"{key} bulunamadı (henüz açıklanmamış olabilir).")
         return 2
     yearly, monthly, src = found
+    old = next((r for r in enag if r[0] == key), None)
+    if old and monthly is None:
+        print(f"{key}: aylık değer hâlâ yok.")
+        return 0
     enag = [r for r in enag if r[0] != key] + [[key, yearly, monthly]]
     enag.sort(key=lambda r: r[0])
     veri["enag"] = enag[-24:]

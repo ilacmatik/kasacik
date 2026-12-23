@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-04",
+  "version": "2026-12-23",
   "severanceCeilings": [
     [
       "2025-01-01",
@@ -20,7 +20,11 @@
   ],
   "bes": {
     "stateRate": 0.2,
-    "yearlyCap": 79272
+    "yearlyCap": 79272,
+    "yearlyCaps": {
+      "2026": 79272,
+      "2027": 103118.4
+    }
   },
   "minPay": {
     "threshold": 50000,
@@ -52,7 +56,6 @@
     "tcmbCardRates": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Bankacilik+Verileri/Kredi_Karti_Islemlerinde_Uygulanacak_Azami_Faiz_Oranlari",
     "tcmbCpi": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Tuketici+Fiyatlari",
     "tcmbPpi": "https://www.tcmb.gov.tr/wps/wcm/connect/TR/TCMB+TR/Main+Menu/Istatistikler/Enflasyon+Verileri/Uretici+Fiyatlari",
-    "harem": "wss://hrmsocketonly.haremaltin.com/socket.io/?EIO=4&transport=websocket",
     "truncgil": "https://finans.truncgil.com/v4/today.json"
   },
   "enag": [
@@ -79,7 +82,22 @@
     [
       "2026-11",
       44.57,
-      null
+      1.74
     ]
-  ]
+  ],
+  "fundWithholding": 17.5,
+  "cpiGroups": {
+    "month": "2026-11",
+    "rates": {
+      "food": 31.5,
+      "housing": 39.82,
+      "transport": 35.03,
+      "restaurant": 27.83,
+      "communication": 25.84,
+      "clothing": 13.55,
+      "health": 42.46,
+      "furnishing": 22.36,
+      "education": 48.43
+    }
+  }
 }
